@@ -1,0 +1,5 @@
+duckdb
+jupyterlab
+matplotlib
+pandas
+seaborn
